@@ -1,0 +1,9 @@
+server:
+  port: 3000
+  admin_password: "change-me-to-a-strong-password"
+
+decks:
+  my-deck:
+    title: "My Presentation"
+    path: "/absolute/path/to/deck/directory"
+    entry: "index.html"

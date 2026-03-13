@@ -1,0 +1,19 @@
+{
+  "name": "deckhost",
+  "version": "0.1.0",
+  "description": "Self-hosted deck hosting with analytics",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "hono": "^4",
+    "js-yaml": "^4"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/js-yaml": "^4"
+  }
+}
